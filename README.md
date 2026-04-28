@@ -1,5 +1,33 @@
 # How-to-use-TemplateSelector-in-.Net-MAUI-SfAccordion
 
+**Repository Description**  
+This repository contains a .NET MAUI sample that demonstrates how to use a `DataTemplateSelector` with the Syncfusion **SfAccordion** control to dynamically apply different templates to accordion items.
+
+The sample shows how to choose between two distinct visual styles for accordion items at runtime based on data conditions, enabling flexible and data‑driven UI customization in .NET MAUI applications.
+
+## Project Overview
+The purpose of this project is to help developers understand how to use a custom template selector with the Syncfusion SfAccordion in .NET MAUI. It illustrates how different templates can be applied to accordion items depending on data values, allowing richer and more adaptive user interfaces.
+
+## Features
+- Integration of Syncfusion .NET MAUI SfAccordion  
+- Use of `DataTemplateSelector` for dynamic template selection  
+- Support for multiple item styles within a single accordion  
+- Custom header and content layouts using XAML  
+- Expand mode configuration to allow a single open item at a time  
+
+## Prerequisites
+Ensure the following requirements are met before running this project:
+- Visual Studio 2022  
+- .NET SDK compatible with .NET MAUI  
+
+## Installation and Running the Project
+1. Clone or download this repository to your local machine.
+2. Open the solution file in Visual Studio 2022.
+3. Restore the NuGet packages by rebuilding the solution.
+4. Build and run the project on a supported .NET MAUI platform.
+
+## About Sample
+
 This article illustrates how to use TemplateSelector on [.NET MAUI SfAccordion](https://www.syncfusion.com/maui-controls/maui-accordion). In this example, we will use the TemplateSelector in SfAccordion.
 
 The [SfAccordion](https://help.syncfusion.com/maui/accordion/getting-started) control is properly initialized with the necessary properties. `AccordionTemplateSelector` class is responsible for choosing between two different templates for each item in the accordion There are two styles for the items:
@@ -102,3 +130,28 @@ public class ItemInfo
 ```
 
  Download the complete sample from [GitHub](https://github.com/SyncfusionExamples/How-to-use-TemplateSelector-in-.Net-MAUI-SfAccordion/tree/TemplateSelector)
+
+## Usage
+Run the application to observe how the SfAccordion dynamically applies different templates to items.  
+The **custom style** displays a colored background, button, and label, while the **default style** shows a centered label only. The template applied is determined at runtime using the `AccordionTemplateSelector`.
+
+## Documentation
+- General Syncfusion documentation:
+https://help.syncfusion.com/
+- .NET MAUI Introduction:
+https://help.syncfusion.com/maui/introduction/overview
+- .NET MAUI Accordion Getting Started:
+https://help.syncfusion.com/maui/accordion/getting-started
+
+## Additional Resources
+- Syncfusion MAUI Accordion product overview:
+https://www.syncfusion.com/maui-controls/maui-accordion
+
+## Troubleshooting
+- Ensure the template selector is registered in the resource dictionary.
+- Verify that ID or condition logic correctly maps to templates.
+- Rebuild the solution if UI updates are not reflected.
+- Check output logs for binding or rendering errors.
+
+## Support
+For detailed API references, template customization guidance, and advanced scenarios, refer to the Syncfusion .NET MAUI Accordion documentation links provided above.
